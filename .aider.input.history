@@ -1,0 +1,74 @@
+
+# 2025-11-21 00:01:47.020865
++Code the following app
++```
++Create an official English description for GasGuardian AI, maximum 350 words, professional yet easy-to-understand tone.
++
++Gas3Guardian AI is a DApp running exclusively on Base network (Coinbase-built Ethereum Layer-2) that helps users save on gas fees by:
++1. Predicting Base gas prices for the next 1–10 minutes using a simple machine-learning model (linear regression + lightweight ensemble) hosted on OpenxAI X Studio.
++2. Bundling up to 10 user transactions into a single transaction only when predicted gas is low.
++3. Strictly enforcing a user-defined maximum budget — no transaction ever costs more than the set limit.
++
++Mandatory technical facts (do not invent anything beyond these):
++- Chain: Base mainnet only (not Ethereum mainnet)
++- Average Base gas price November 2025: 0.01–0.1 gwei
++- AI model deployed via OpenxAI X Studio (can use deepseekr1 template or small custom model)
++- Smart contract written in Solidity 0.8.x, fully EVM-compatible
++- Revenue model: 1% fee taken only from the gas amount actually saved (not 1% of total transaction value)
++- AI model monetized via X Studio subscription NFT or pay-per-call
++- Frontend: React + Wagmi/viem, free deployment on Vercel/Netlify
++- Total MVP deployment cost on Base mainnet: less than $10
++
++DO NOT include any of the following (risk of hallucination or overclaim):
++- Accuracy claims above 93%
++- Savings promises of “up to 90%” or similar
++- Phrases like “world’s first,” “revolutionary,” or “game-changing”
++- Unimplemented integrations (e.g., native Coinbase Smart Wallet, full ERC-4337 AA, etc.)
++- Specific revenue, TVL, or user-number projections
++
++Use neutral, factual, developer-friendly language. Provide two versions:
++1. Short version (1 paragraph, ~100 words)
++2. Long version (max 350 words) with the subheadings “How It Works” and “Why Base”
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 00:01:47.021692
++Code the following app
++```
++Create an official English description for GasGuardian AI, maximum 350 words, professional yet easy-to-understand tone.
++
++Gas3Guardian AI is a DApp running exclusively on Base network (Coinbase-built Ethereum Layer-2) that helps users save on gas fees by:
++1. Predicting Base gas prices for the next 1–10 minutes using a simple machine-learning model (linear regression + lightweight ensemble) hosted on OpenxAI X Studio.
++2. Bundling up to 10 user transactions into a single transaction only when predicted gas is low.
++3. Strictly enforcing a user-defined maximum budget — no transaction ever costs more than the set limit.
++
++Mandatory technical facts (do not invent anything beyond these):
++- Chain: Base mainnet only (not Ethereum mainnet)
++- Average Base gas price November 2025: 0.01–0.1 gwei
++- AI model deployed via OpenxAI X Studio (can use deepseekr1 template or small custom model)
++- Smart contract written in Solidity 0.8.x, fully EVM-compatible
++- Revenue model: 1% fee taken only from the gas amount actually saved (not 1% of total transaction value)
++- AI model monetized via X Studio subscription NFT or pay-per-call
++- Frontend: React + Wagmi/viem, free deployment on Vercel/Netlify
++- Total MVP deployment cost on Base mainnet: less than $10
++
++DO NOT include any of the following (risk of hallucination or overclaim):
++- Accuracy claims above 93%
++- Savings promises of “up to 90%” or similar
++- Phrases like “world’s first,” “revolutionary,” or “game-changing”
++- Unimplemented integrations (e.g., native Coinbase Smart Wallet, full ERC-4337 AA, etc.)
++- Specific revenue, TVL, or user-number projections
++
++Use neutral, factual, developer-friendly language. Provide two versions:
++1. Short version (1 paragraph, ~100 words)
++2. Long version (max 350 words) with the subheadings “How It Works” and “Why Base”
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 00:02:37.593934
++apply changes
+
+# 2025-11-21 00:02:37.594543
++apply changes
